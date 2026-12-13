@@ -1,0 +1,9 @@
+# Результаты сборки и созданные при запуске базы данных.
+bin/
+database/
+benchmark_db/
+__pycache__/
+*.pyc
+*.meta
+*.pages
+*.meta.tmp
